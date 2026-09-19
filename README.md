@@ -28,7 +28,7 @@ npm run sync
 ## 📖 Documentation
 
 - **[REQUIREMENTS.md](./REQUIREMENTS.md)** - System vision and event schema
-- **[CLAUDE.md](./CLAUDE.md)** - Instructions for working with this codebase
+- **[AGENTS.md](./AGENTS.md)** - Instructions for working with this codebase
 - **[PHASE1.md](./PHASE1.md)** - Core infrastructure (complete ✅)
 - **[PHASE2.md](./PHASE2.md)** - MCP server (complete ✅)
 - **[PHASE3.md](./PHASE3.md)** - View generation (complete ✅)
@@ -88,7 +88,7 @@ life-stream/
 │   ├── example.ts      # Usage examples
 │   └── test-mcp.ts     # MCP tool tests
 ├── REQUIREMENTS.md      # System requirements
-├── CLAUDE.md            # Developer guide
+├── AGENTS.md            # Developer guide
 └── MCP-SETUP.md         # Claude Desktop setup
 ```
 

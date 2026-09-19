@@ -286,7 +286,7 @@ User: "What did I work on this week?"
     sync-fitbit.py         # Fitbit sync script
     query.py               # CLI query utility
   REQUIREMENTS.md          # This file
-  CLAUDE.md                # Instructions for Claude Code
+  AGENTS.md                # Instructions for Claude Code
 ```
 
 ---
